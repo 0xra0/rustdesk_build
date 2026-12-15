@@ -19,21 +19,21 @@ Custom build scripts and patches for [RustDesk](https://rustdesk.com/) — an op
 
 ## Current version
 
-**RustDesk 1.5.3** — Flutter 3.24.5 · flutter\_rust\_bridge 1.80.1 · vcpkg `9e593bb1`
+**RustDesk 1.5.5** — Flutter 3.24.5 · flutter\_rust\_bridge 1.80.1 · vcpkg `9e593bb1`
 
 ## Download
 
-Download the 1.5.3 builds from the [v1.5.3 release](https://github.com/0xra0/rustdesk_build/releases/tag/v1.5.3).
+Download the 1.5.5 builds from the [v1.5.5 release](https://github.com/0xra0/rustdesk_build/releases/tag/v1.5.5).
 
 | Asset | Target |
 |-------|--------|
-| `rustdesk-1.5.3-x86_64.zip` | Linux x86_64 |
-| `rustdesk-1.5.3-aarch64.apk` | Android aarch64 |
+| `rustdesk-1.5.5-x86_64.zip` | Linux x86_64 |
+| `rustdesk-1.5.5-aarch64.apk` | Android aarch64 |
 
 The Linux zip contains a `usr/` tree and its `usr/bin/rustdesk` is an absolute symlink, so it must be extracted at the filesystem root:
 
 ```bash
-sudo unzip -o rustdesk-1.5.3-x86_64.zip -d /
+sudo unzip -o rustdesk-1.5.5-x86_64.zip -d /
 ```
 
 To run RustDesk as a background service:

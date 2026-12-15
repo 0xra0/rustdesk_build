@@ -124,7 +124,7 @@ _fn_hwcodec() {
 # ── Package identity ──────────────────────────────────────────────────────────
 _pkgname='rustdesk'
 pkgname="${_pkgname}"
-_pkgver='1.5.3'
+_pkgver='1.5.5'
 pkgver="${_pkgver//-/.}"
 pkgrel=1
 _sfx=''
@@ -149,6 +149,7 @@ _HBB=(
   '1.4.9:20260702-7e1c392c62d39c364127307cd408421dd5f8cfb0'
   '1.5.0:20260923-229b904508364c8997aad0fb5af57effac859f60'
   '1.5.3:20261028-fae47e024dd83cef6aaecde0aa7d11731df11649'
+  '1.5.5:20261127-4aa4ed26519b15ede45ca3fa5b955c687b4cd3ae'
 )
 _pkgverhbb="$(_fn_VCL "${_pkgver}" -eq "${_HBB[@]}")"; unset _HBB
 test "$(_vercmp "${_pkgver}" '1.3.7')" -lt 0 -o ! -z "${_pkgverhbb}" \

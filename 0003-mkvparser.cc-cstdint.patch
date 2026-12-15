@@ -1,15 +1,14 @@
 --- mkvparser.cc
 +++ mkvparser.cc
-@@ -16,7 +16,7 @@
+@@ -16,6 +16,7 @@
  #include <cfloat>
  #include <climits>
  #include <cmath>
--#include <cstdint>
 +#include <stdint.h>
  #include <cstring>
  #include <memory>
  #include <new>
-@@ -249,39 +249,39 @@
+@@ -248,39 +249,39 @@ long UnserializeFloat(IMkvReader* pReade
        float f;
        uint32_t ff;
        static_assert(sizeof(float) == sizeof(uint32_t), "");

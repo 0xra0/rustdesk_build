@@ -1,17 +1,11 @@
-diff -pNaru5 a/flutter/lib/desktop/pages/desktop_home_page.dart b/flutter/lib/desktop/pages/desktop_home_page.dart
---- a/flutter/lib/desktop/pages/desktop_home_page.dart	2024-12-21 02:09:03.000000000 -0500
-+++ b/flutter/lib/desktop/pages/desktop_home_page.dart	2024-12-23 00:34:54.631074022 -0500
-@@ -422,11 +422,11 @@ class _DesktopHomePageState extends Stat
-       ),
-     );
-   }
- 
-   Widget buildHelpCards(String updateUrl) {
+--- a/flutter/lib/desktop/pages/desktop_home_page.dart	2026-12-16 00:15:59.616163258 +0200
++++ b/flutter/lib/desktop/pages/desktop_home_page.dart	2026-12-16 00:15:59.634541581 +0200
+@@ -439,7 +439,7 @@ class _DesktopHomePageState extends Stat
+         await start_service(true);
+       });
+     }
 -    if (!bind.isCustomClient() &&
 +    if (false && !bind.isCustomClient() &&
          updateUrl.isNotEmpty &&
          !isCardClosed &&
          bind.mainUriPrefixSync().contains('rustdesk')) {
-       return buildInstallCard(
-           "Status",
-
